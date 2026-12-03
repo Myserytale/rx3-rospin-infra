@@ -1,6 +1,6 @@
 ROSPIN Space Talks - Cloud Automation and Deployment Workshop - Submission
 
-Team name:    RealieX3
+Team name:    RealizeX3
 Team code:    rx3
 Members:
   - Lengyel László-Levente, @Myserytale
