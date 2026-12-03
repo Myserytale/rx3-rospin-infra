@@ -1,0 +1,20 @@
+ROSPIN Space Talks - Cloud Automation and Deployment Workshop - Submission
+
+Team name:    RealieX3
+Team code:    rx3
+Members:
+  - Lengyel László-Levente, @Myserytale
+
+Apps repository:   https://github.com/Myserytale/rx3-rospin-apps
+Infra repository:  https://github.com/Myserytale/rx3-rospin-infra
+
+Live frontend:     https://rospin-ui-rx3-dev-f0e5.proudrock-bfcb7dba.germanywestcentral.azurecontainerapps.io
+Live backend:      https://rospin-api-rx3-dev-f0e5.proudrock-bfcb7dba.germanywestcentral.azurecontainerapps.io/docs
+
+Green runs:
+  terraform:  https://github.com/Myserytale/rx3-rospin-infra/actions/runs/47185880420
+  backend:    https://github.com/Myserytale/rx3-rospin-apps/actions/runs/47187301128
+  frontend:   https://github.com/Myserytale/rx3-rospin-apps/actions/runs/47187301125
+
+What did your AI agent change? (one sentence)
+  The AI agent turned the workshop NDVI demo into a landslide-risk dashboard for the Bicaz Lifeline study, showing H_A–H_D slope scores and road hazards with clearer map layers and hotspot markers.
