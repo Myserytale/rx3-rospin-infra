@@ -4,6 +4,8 @@ Team name:    RealizeX3
 Team code:    rx3
 Members:
   - Lengyel László-Levente, @Myserytale
+  - Robert-Lucian Hatos
+  - Cedică Melisa
 
 Apps repository:   https://github.com/Myserytale/rx3-rospin-apps
 Infra repository:  https://github.com/Myserytale/rx3-rospin-infra
